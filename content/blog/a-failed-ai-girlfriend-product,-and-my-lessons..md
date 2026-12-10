@@ -1,6 +1,7 @@
 ---
 title: A Failed AI Girlfriend Product, and My Lessons.
 date: 2024-09-23T04:48:17.052Z
+canonical: https://mazzzystar.com/ai-girlfriend-product
 ---
 
 

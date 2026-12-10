@@ -1,6 +1,7 @@
 ---
 title: 用 2 万条真人AI海龟汤数据评估大模型推理能力
 date: 2024-09-21T14:07:12.115Z
+canonical: https://mazzzystar.com/turtle-benchmark-zh
 ---
 
 

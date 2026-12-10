@@ -1,6 +1,7 @@
 ---
 title: Run CLIP on iPhone to Search Photos
 date: 2024-09-23T04:46:26.880Z
+canonical: https://mazzzystar.com/run-clip-on-iphone-to-search-photos
 ---
 
 > Update: I have made Queryable [open-source](https://github.com/mazzzystar/Queryable). This might help you learn how to [export Core ML](https://github.com/mazzzystar/Queryable#core-ml-export) models, as well as how to calculate, store, search, and accelerate queries.
